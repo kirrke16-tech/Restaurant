@@ -1,5 +1,7 @@
 # VS Grand
 
+[Open the live menu](https://vs-grand-qr.singingwaterlily256.chatgpt.site) · [Short link for sharing](https://da.gd/vsgrand)
+
 Restaurant table ordering with QR codes, waiter calls, dining or takeaway, preparation times, cash and UPI checkout, WhatsApp receipts, and daily sales in Indian Standard Time.
 
 ## Local setup
